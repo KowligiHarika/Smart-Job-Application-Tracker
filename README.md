@@ -1,21 +1,23 @@
 # Smart Job Application Tracker
 
-Create a record, update its status, view dashboard counts, and delete it. SQLite stores records locally. Single-user demo; no authentication or deployment configuration.
+🚀 **Live Demo:** https://smart-job-application-tracker-mt9d.onrender.com
 
-## Windows setup
+A Flask and SQLite portfolio demo for tracking job applications by company, role, interview date and application status.
+
+## Run locally
 
 ```powershell
 py -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe app.py
-```
-Open http://127.0.0.1:5000 in your browser. Stop with Ctrl+C.
-
-## Tests
-```powershell
-.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-.venv\Scripts\python.exe -m pytest
+.venv\\Scripts\\python.exe -m pip install -r requirements.txt
+.venv\\Scripts\\python.exe app.py
 ```
 
-## Portfolio
-Explain the routes, data flow and limitations. Customize and test before publishing. This is a local learning project, not production software.
+Open `http://127.0.0.1:5000`.
+
+## Features
+- Add a company, role and interview date.
+- Track Applied, Interview, Offer and Rejected statuses.
+- View status counts, update records and delete demo entries.
+
+## Demo limitations and privacy
+This is a public, unauthenticated learning demo. Use fictional sample entries only; do not enter personal job-search details or contact information. SQLite storage on the free hosted service is temporary and may be reset when the service restarts or redeploys. It is not production-ready.
